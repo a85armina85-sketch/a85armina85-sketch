@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Armin Naseri — Python Developer, Django and future AI engineer"/>
+<img src="header.svg" width="100%" alt="Armin Naseri — Python Developer, Django and future AI engineer"/>
 
 <p>
   <a href="mailto:a85armina85@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
@@ -14,7 +15,7 @@
 
 ---
 
-<img src="assets/about.svg" width="100%" alt="About me"/>
+<img src="about.svg" width="100%" alt="About me"/>
 
 🎓 I am a **Computer Engineering student at Razi University** with a strong passion for Python and modern software development.
 
@@ -31,7 +32,7 @@ My long-term goal is to build a solid foundation in software development and mov
 
 ---
 
-<img src="assets/skills.svg" width="100%" alt="Current skills and tools"/>
+<img src="skills.svg" width="100%" alt="Current skills and tools"/>
 
 | Category | Technologies & Skills |
 | :--- | :--- |
@@ -57,7 +58,7 @@ My long-term goal is to build a solid foundation in software development and mov
 
 ---
 
-<img src="assets/certifications.svg" width="100%" alt="Certifications"/>
+<img src="certifications.svg" width="100%" alt="Certifications"/>
 
 <table>
 <tr>
@@ -232,7 +233,7 @@ Issued by Darsman (درسمن)
 
 ---
 
-<img src="assets/roadmap.svg" width="100%" alt="Learning roadmap"/>
+<img src="roadmap.svg" width="100%" alt="Learning roadmap"/>
 
 ```text
 ✅ Python Fundamentals & OOP
