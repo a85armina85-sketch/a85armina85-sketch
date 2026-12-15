@@ -274,4 +274,3 @@ My long-term goal is to build a solid foundation in software development and mov
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:06b6d4&height=100&section=footer" width="100%"/>
 </div>
-این پروفایل گیت هاب منه خسته شدم ازش میشه چند نمونه زیبا و حرفه ای بهم نشون بدی
